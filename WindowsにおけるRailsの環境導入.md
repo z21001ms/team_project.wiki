@@ -1,6 +1,7 @@
 # はじめに
 
-MINGW + GitBash は開発環境としてGit周りの利用が主となるので割愛します。
+PowerShell + MINGW + GitBashの環境で構築したものとなります。
+MINGW + GitBash はGit周りの利用が主となるので割愛します。
 今回の実装済み環境は次の通りです。(2021.01.04 時点)
 
 - PowerShell 7 (x64)
