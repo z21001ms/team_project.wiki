@@ -8,3 +8,8 @@ MINGW + GitBash は開発環境としてGit周りの利用が主となるので�
 - npm 8.1.2
 - yarn 1.22.17
 - Ruby on Rails 7.0.0
+
+
+# 以下メモ
+
+[npm入門](https://qiita.com/maitake9116/items/7825d90c09f3e2f87dea)
