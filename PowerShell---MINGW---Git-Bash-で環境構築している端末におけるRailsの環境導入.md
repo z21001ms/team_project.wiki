@@ -11,5 +11,6 @@ MINGW + GitBash は開発環境としてGit周りの利用が主となるので�
 
 
 # 以下メモ
-
-[npm入門](https://qiita.com/maitake9116/items/7825d90c09f3e2f87dea)
+- [Windows への PowerShell のインストール](https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2)
+- [Getting Started with Rails](https://guides.rubyonrails.org/v6.1/getting_started.html)
+- [npm入門](https://qiita.com/maitake9116/items/7825d90c09f3e2f87dea)
